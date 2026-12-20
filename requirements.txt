@@ -1,0 +1,11 @@
+cd E:\AI-Inventory-Management-Assistant
+
+@"
+streamlit
+pandas
+plotly
+"@ | Set-Content requirements.txt
+
+Write-Host "requirements.txt created successfully!"
+
+code requirements.txt
